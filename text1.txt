@@ -1,0 +1,6 @@
+T1.This would be the first text file.
+T1.Hopefully, it can parse the other texts along with this one.
+T1.Fingers  crossed.
+T1.a#
+T1.b#
+T1.c#

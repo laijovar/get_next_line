@@ -1,0 +1,6 @@
+T4.Hello,
+T4.This is the T4 test text file.
+T4.It contains multiple lines.
+T4.Just to make sure that the program works.
+T4.I am now trying to add more text so that i can test with a bigger buffer.
+T4.End of test file.

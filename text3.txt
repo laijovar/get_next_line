@@ -1,0 +1,5 @@
+T3.This project is straightforward and does not support complex bonus features.
+T3.However, we trust your creativity.
+T3.If you have completed the mandatory part, consider attempting
+T3.this bonus section.
+T3.

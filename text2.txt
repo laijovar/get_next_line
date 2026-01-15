@@ -1,0 +1,6 @@
+T2.This is the second text.
+T2.O12345
+T2.
+T2.Text 2 should also be printed.
+T2.Right.
+T2.End!
